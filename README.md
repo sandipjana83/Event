@@ -103,7 +103,7 @@ You need to set up environment variables in both the `frontend` and `backend` di
 
 ### `frontend/.env.local`
 ```env
-NEXT_PUBLIC_CONTRACT_ID="C...YOUR_CONTRACT_ID...XYZ"
+NEXT_PUBLIC_CONTRACT_ID="CALXJFTEF6PCGBGD7RR7RSEQKW6FL5HWYMPR6F2IJMUSKGOIM5DSZDJ7"
 NEXT_PUBLIC_NETWORK_PASSPHRASE="Test SDF Network ; September 2015"
 NEXT_PUBLIC_RPC_URL="https://soroban-testnet.stellar.org:443"
 NEXT_PUBLIC_BACKEND_URL="http://localhost:8000" # Optional: For local development
@@ -111,7 +111,7 @@ NEXT_PUBLIC_BACKEND_URL="http://localhost:8000" # Optional: For local developmen
 
 ### `backend/.env`
 ```env
-CONTRACT_ID="C...YOUR_CONTRACT_ID...XYZ"
+CONTRACT_ID="CALXJFTEF6PCGBGD7RR7RSEQKW6FL5HWYMPR6F2IJMUSKGOIM5DSZDJ7"
 NETWORK_PASSPHRASE="Test SDF Network ; September 2015"
 RPC_URL="https://soroban-testnet.stellar.org:443"
 # Supabase Pooler URL (Transaction mode, port 6543)
